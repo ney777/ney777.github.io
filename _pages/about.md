@@ -24,7 +24,7 @@ about_cv:
   enabled: true
   academic_service:
     - role: Journal Reviewer
-      text: IEEE TKDE, IEEE TMC, IEEE TNNLS
+      text: IEEE TKDE, IEEE TMC, IEEE TNNLS, IJHCI
     - role: Conference Reviewer / Program Committee
       text: CVPR, WWW, KDD, AAAI, IJCAI, ICME
     - role: Standards Contribution
