@@ -48,19 +48,31 @@ footer.sticky-bottom {
 .footer-visitor-stats {
   flex: 0 0 auto;
   margin-left: auto;
-  color: var(--global-footer-text-color);
   text-align: right;
   white-space: nowrap;
+
+  span,
+  strong {
+    color: #000;
+
+    // The dark theme reverses the footer to a light background.
+    html[data-theme="dark"] & {
+      color: rgba(0, 0, 0, 0.05);
+    }
+
+    &::selection {
+      background-color: #174f99;
+      color: #fff;
+    }
+  }
 }
 
 .footer-visitor-stats strong {
-  color: inherit;
   font-weight: 600;
 }
 
 .footer-visitor-stats__divider {
   margin: 0 0.35rem;
-  color: var(--global-footer-text-color);
 }
 
 @media (max-width: 576px) {
